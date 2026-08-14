@@ -1,1 +1,3 @@
-[[Home]] · [[Getting Started]] · [[Ranks]] · [[Classes]] · [[Attributes]] · [[Stats]] · [[Elements]]
+---
+
+[[Home]] · [[Getting Started]] · [[Classes]] · [[Equipment]] · [[Blacksmithing]] · [[Enchanting and Modifiers]]
