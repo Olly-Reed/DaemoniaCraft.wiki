@@ -4,8 +4,8 @@ Stats are the numerical properties that determine how your character performs.
 
 They come from several sources, including:
 
-- Natural [[Classes|class]] progression
-- [[Attributes|Attribute Points]]
+- Natural [class](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Classes) progression
+- [Attribute Points](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Attributes)
 - Equipment
 - Skills and other effects
 
@@ -41,7 +41,7 @@ Use `/profile` to view your character information.
 | **Parry Rating** | Contributes to parrying. |
 | **Magic Damage Reduction** | Reduces incoming magical damage. |
 | **Physical Damage Reduction** | Reduces incoming physical damage. |
-| **Element Defense** | Provides defense against a specific [[Elements|element]]. |
+| **Element Defense** | Provides defense against a specific [element](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Elements). |
 
 ## Resource & Recovery Stats
 
@@ -60,13 +60,13 @@ Use `/profile` to view your character information.
 
 **Magical Might** is an offensive magic scaling stat.
 
-It can be gained naturally by [[Spellcaster]] and through the [[Attributes|Magical Might attribute]].
+It can be gained naturally by [[Spellcaster]] and through the [Magical Might attribute](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Attributes).
 
 ### Magical Mending
 
 **Magical Mending** is a support/healing-oriented magic scaling stat.
 
-It can be gained naturally by [[Support]] and through the [[Attributes|Magical Mending attribute]].
+It can be gained naturally by [[Support]] and through the [Magical Mending attribute](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Attributes).
 
 ## Current Stat Caps
 
