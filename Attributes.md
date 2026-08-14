@@ -2,7 +2,7 @@
 
 Attributes are the stats that players directly invest **Attribute Points** into.
 
-All five base classes currently gain **3 Attribute Points per level**. Attribute bonuses are applied on top of the natural stats gained from your [[Classes|class]].
+All five base classes currently gain **3 Attribute Points per level**. Attribute bonuses are applied on top of the natural stats gained from your [class](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Classes).
 
 Use `/attr` to spend Attribute Points.
 
