@@ -155,6 +155,6 @@ To leave a dungeon, you can use:
 
 ## What Next?
 
-After completing the tutorial, your next objective is to reach **Level 10**, select your [[Classes|class]], awaken your subclass and begin class progression from Level 1.
+After completing the tutorial, your next objective is to reach **Level 10**, select your [[Classes]], awaken your subclass and begin class progression from Level 1.
 
 See [[Getting Started]].
