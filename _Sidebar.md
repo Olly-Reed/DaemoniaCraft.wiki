@@ -29,4 +29,5 @@
 - [[Weapons]]
 - [[Armor]]
 - [[Accessories]]
-- [[Equipment Sources]]
+- [[Blacksmithing]]
+- [[Enchanting and Modifiers]]
