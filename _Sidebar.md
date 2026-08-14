@@ -22,3 +22,11 @@
 - [[Attributes]]
 - [[Stats]]
 - [[Elements]]
+
+## Equipment
+
+- [[Equipment]]
+- [[Weapons]]
+- [[Armor]]
+- [[Accessories]]
+- [[Equipment Sources]]
