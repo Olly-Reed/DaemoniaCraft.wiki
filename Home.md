@@ -14,8 +14,8 @@ DaemoniaCraft combines two main styles of gameplay:
 3. Choose one of the five [[Classes]].
 4. A subclass from your chosen class is automatically selected at random.
 5. Your combat level resets to **Level 1** and your class progression begins.
-6. Progress through the rank system, spend [Attribute Points](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Attributes) and develop your build.
-7. Improve your character through increasingly powerful [[Equipment]].
+6. Progress through the rank system, spend Attribute Points and develop your build.
+7. Improve your build through increasingly powerful [[Equipment]].
 
 ## Character & Progression
 
@@ -34,4 +34,5 @@ DaemoniaCraft combines two main styles of gameplay:
 - [[Weapons]]
 - [[Armor]]
 - [[Accessories]]
-- [[Equipment Sources]]
+- [[Blacksmithing]]
+- [[Enchanting and Modifiers]]
