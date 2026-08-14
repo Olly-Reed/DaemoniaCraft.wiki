@@ -47,6 +47,10 @@ See [[Awakening and Subclasses]] for how the awakening system works.
 | **B** | 50 | 258 | 544 | 86 | 170 | 3 |
 | **A** | 80 | 413 | 896 | 139 | 276 | 3 |
 | **S** | 100 | 536 | 1,198 | 181 | 362 | 3 |
+| **S+** | 150 | 616 | 1,353 | 208.5 | 414.5 | 3 |
+| **S2** | 330 | 1,083 | 2,252.38 | 367.94 | 718.56 | 4.5 |
+| **SSS** | 660 | 1,500 | 3,054.88 | 510.19 | 989.81 | 6 |
+| **N** | 1000 | 2,170.12 | 4,342.37 | 738.36 | 1,424.77 | 9 |
 
 ### Magic & Combat Stats
 
@@ -58,6 +62,10 @@ See [[Awakening and Subclasses]] for how the awakening system works.
 | **B** | 50 | 15 | 209 | 59 | 3 | 12.8 | 12.8 | 11.2 |
 | **A** | 80 | 20 | 329 | 89 | 4 | 18.8 | 18.8 | 17.2 |
 | **S** | 100 | 25 | 409 | 109 | 5 | 22.8 | 22.8 | 21.2 |
+| **S+** | 150 | 25 | 509 | 134 | 5 | 27.8 | 27.8 | 26.2 |
+| **S2** | 330 | 25 | 1,086 | 281.62 | 5 | 35 | 30 | 35 |
+| **SSS** | 660 | 25 | 1,600.5 | 413.62 | 5 | 35 | 30 | 35 |
+| **N** | 1000 | 25 | 2,424.66 | 626.41 | 5 | 35 | 30 | 35 |
 ### Recovery Stats
 
 | Rank | Level | Health Regeneration | Mana Regeneration | Stamina Regeneration |
@@ -68,6 +76,10 @@ See [[Awakening and Subclasses]] for how the awakening system works.
 | **B** | 50 | 11 | 26 | 0.1 |
 | **A** | 80 | 17 | 41 | 0.1 |
 | **S** | 100 | 21 | 51 | 0.1 |
+| **S+** | 150 | 26 | 63.5 | 0.1 |
+| **S2** | 330 | 55.12 | 135.56 | 0.15 |
+| **SSS** | 660 | 81.12 | 199.81 | 0.2 |
+| **N** | 1000 | 122.88 | 302.71 | 0.3 |
 
 Secondary statistics use the same raw stat values shown by DaemoniaCraft's character systems. See [[Stats]] for what each statistic does.
 
@@ -78,7 +90,11 @@ Secondary statistics use the same raw stat values shown by DaemoniaCraft's chara
 - **C Rank:** Level 25
 - **B Rank:** Level 50
 - **A Rank:** Level 80
-- **S Rank:** Level 100+
+- **S Rank:** Level 100
+- **S+ Rank:** Level 150
+- **S2 Rank:** Level 330
+- **SSS Rank:** Level 660
+- **N Rank:** Level 1000
 
 ## Related Pages
 
