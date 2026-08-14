@@ -12,7 +12,7 @@ DaemoniaCraft combines two main styles of gameplay:
 1. Complete the [[Tutorial]].
 2. Level your unclassed Hunter to **Level 10**.
 3. Choose one of the five [[Classes]].
-4. A [[Awakening and Subclasses|subclass]] from your chosen class is **automatically selected at random**.
+4. A [[Awakening and Subclasses]] from your chosen class is **automatically selected at random**.
 5. Your combat level resets to **Level 1** and your class progression begins.
 6. Progress through the **E–S Ranks**, spend [[Attributes|Attribute Points]] and develop your build.
 
