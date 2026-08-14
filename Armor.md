@@ -1,91 +1,156 @@
 # Armor
 
-DaemoniaCraft uses three main standard armor styles:
+DaemoniaCraft uses three standard armor styles plus several shield forms.
 
-- **Heavy Armor**
-- **Light Armor**
-- **Spellcaster Armor**
+## Armor Styles
 
-Each style contains:
+Each armor style has:
 
 - Helmet
 - Chestplate
 - Leggings
 - Boots
 
-The armor style determines its defensive profile and which classes can use it.
-
-## Armor Styles
-
-| Armor Style | Classes | Approximate Defense Profile |
+| Armor Style | Standard Classes | Relative Defense Chassis |
 |---|---|---:|
-| **Heavy Armor** | Tanker, Fighter | 100% baseline |
-| **Light Armor** | Fighter, Assassin | ~67.5% of Heavy |
-| **Spellcaster Armor** | Spellcaster, Support | ~45% of Heavy |
+| **Heavy Armor** | Tanker, Fighter | 100% |
+| **Light Armor** | Fighter, Assassin | ~67.5% |
+| **Spellcaster Armor** | Spellcaster, Support | ~45% |
 
-These percentages describe the intended relative defensive chassis before material choices and other item bonuses are considered.
+These percentages describe the relative base defensive chassis before materials, modifiers and upgrades.
 
 ## Heavy Armor
 
-Heavy Armor is the most defensive standard armor style.
+Heavy Armor provides the highest raw Defense potential.
 
-It is intended for:
+It is the main defensive armor for:
 
-- [[Tanker]]
-- [[Fighter]]
-
-Heavy Armor provides the highest base Defense potential of the three standard armor styles.
+- Tanker
+- Fighter
 
 ## Light Armor
 
-Light Armor is intended for:
+Light Armor sacrifices some raw Defense and retains an innate **Dodge** identity.
 
-- [[Fighter]]
-- [[Assassin]]
+It is intended for:
 
-It sacrifices some raw Defense compared with Heavy Armor.
-
-Light Armor also retains an innate **Dodge** identity, supporting more mobile and evasive builds.
+- Fighter
+- Assassin
 
 ## Spellcaster Armor
 
-Spellcaster Armor is intended for:
+Spellcaster Armor has the lowest raw Defense chassis and is intended for:
 
-- [[Spellcaster]]
-- [[Support]]
+- Spellcaster
+- Support
 
-It has the lowest raw Defense chassis of the three standard armor styles, leaving more of the build's power budget for magical, support and utility-oriented item choices.
+Its lower physical chassis leaves more build space for magical and utility-focused stats.
 
-## Armor Rank
+---
 
-Standard armor can be created from **E Rank through S Rank**.
+# Armor Materials
 
-As armor rank increases:
+Armor materials add another stat identity to the finished item.
 
-- Base-stat potential increases
-- Crafting requirements increase
-- Higher-rank materials and improvements become more valuable
+| Material | Identity | Durability |
+|---|---|---:|
+| **Leather** | Dodge Rating | 70% |
+| **Gold** | Max Mana | 70% |
+| **Chain** | Parry Rating | 90% |
+| **Iron** | Flat Defense | 100% |
+| **Diamond** | Flat Max Health | 125% |
+| **Netherite** | Higher flat Defense, durability and a movement penalty | 150% |
 
-## Materials
+> **Note:** Diamond's current Blacksmith material bonus is flat Max Health. The Max Health **enchantment** is a separate percentage-based modifier.
 
-Armor can be created using different materials.
+## Example: S-Rank Heavy Chestplate
 
-Material choice changes the additional identity of the finished item rather than simply changing its appearance.
+The current S-Rank Heavy Chestplate material ranges demonstrate the different identities:
 
-Detailed material bonuses will be covered separately.
+| Material | S-Rank Material Effect |
+|---|---|
+| **Leather** | +2.4–3.6 Dodge Rating |
+| **Gold** | +140–190 Max Mana |
+| **Chain** | +2.8–4.2 Parry Rating |
+| **Iron** | +160–230 Defense |
+| **Diamond** | +280–380 Max Health |
+| **Netherite** | +220–300 Defense and -0.5% Movement Speed |
 
-## Equipment Modifiers
+Material strength changes by:
 
-Armor can receive additional modifiers, but not every modifier is compatible with every armor style.
+- Equipment rank
+- Armor chassis
+- Armor slot
 
-For example, offensive elemental modifiers are not universally available on the most defensive equipment types.
+A Light or Spellcaster Chestplate does not receive the same flat Defense material values as a Heavy Chestplate.
 
-Modifier compatibility and scaling will be documented on the dedicated equipment-modifier page.
+For example, current S-Rank Iron Chestplates use approximately:
+
+| Armor Style | Iron Defense |
+|---|---:|
+| **Heavy** | +160–230 |
+| **Light** | +108–155.2 |
+| **Spellcaster** | +72–103.5 |
+
+The Blacksmith menu displays the exact live range for the item being forged.
+
+---
+
+# Shields
+
+Standard shield forms include:
+
+- Buckler
+- Kite Shield
+- Tower Shield
+- Runic Shield
+
+Full shields such as Kite, Tower and Runic Shields are standard **Tanker** equipment.
+
+Bucklers are treated separately and currently do not use the same base-class restriction.
+
+## Shield Materials
+
+Shields use the same broad material identities as armor, scaled for an offhand defensive item.
+
+### Example: S-Rank Tower Shield
+
+| Material | Current S-Rank Effect |
+|---|---|
+| **Leather** | +0.96–1.44 Dodge Rating |
+| **Gold** | +56–76 Max Mana |
+| **Chain** | +1.12–1.68 Parry Rating |
+| **Iron** | +64–92 Defense |
+| **Diamond** | +112–152 Max Health |
+| **Netherite** | +88–120 Defense and -3.25% Movement Speed |
+
+## Shield Frames
+
+| Frame | Effect |
+|---|---|
+| **Standard Frame** | No stat changes |
+| **Light Frame** | +3% Movement Speed, -15% Defense, -15% Block Rating, -10% Durability |
+| **Reinforced Frame** | +15% Defense, +15% Block Rating, +15% Durability, -3% Movement Speed |
+
+---
+
+# Armor Modifiers
+
+Armor style affects which [enchantments and modifiers](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Enchanting-and-Modifiers) it can receive.
+
+Examples:
+
+- Heavy Armor supports defensive Block-oriented modifiers.
+- Light Armor supports Dodge and several physical/offensive modifiers.
+- Spellcaster Armor supports magical and skill-oriented modifiers.
+- Elemental Defense can be applied across all three armor styles.
+
+See [[Enchanting and Modifiers]] for the full compatibility summary.
 
 ## Related Pages
 
 - [[Equipment]]
 - [[Weapons]]
 - [[Accessories]]
-- [[Equipment Sources]]
-- [[Stats]]
+- [[Blacksmithing]]
+- [[Enchanting and Modifiers]]
