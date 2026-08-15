@@ -133,20 +133,17 @@ Some longer polearms also support **Single-Hand**, using the same trade-offs sho
 
 ---
 
-# Parry-Capable Weapons
+# Parry Modifier
 
-The current equipment-modifier system allows the **Parry Rating** modifier on specific weapon forms:
+The current Enchanter Parry modifier uses a simple family multiplier:
 
-- Main-Gauche
-- Rapier
-- Katana
-- Longsword
-- Broadsword
-- Spear
-- Pike
-- Halberd
+| Weapon Family | Parry Multiplier |
+|---|---:|
+| **Sword family** | 1.00× |
+| **Dagger family** | 0.80× |
+| **Spear / polearm family** | 0.50× |
 
-The modifier is scaled by the receiving weapon; it is not one universal roll for every form.
+Other weapon families cannot receive the normal Parry Rating enchantment.
 
 See [[Enchanting and Modifiers]].
 
