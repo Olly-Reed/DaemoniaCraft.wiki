@@ -67,7 +67,6 @@ Accessories can receive many flexible modifiers, including compatible:
 - Mana
 - Magical Might
 - Magical Mending
-- Advanced Enhancer modifiers at reduced scaling where applicable
 
 Because several accessories can be equipped simultaneously, modifier strength is reduced compared with major armor or weapon pieces where appropriate.
 
