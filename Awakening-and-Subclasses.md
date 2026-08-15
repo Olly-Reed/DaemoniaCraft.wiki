@@ -1,10 +1,10 @@
 # Awakening and Subclasses
 
-DaemoniaCraft separates a player's combat identity into a **base class** and a **subclass**.
+DaemoniaCraft separates a character's combat identity into a **base class** and a **subclass**.
 
-## Base Class Selection
+## Base Class
 
-When an unclassed Hunter reaches **Level 10**, they can choose one of five base classes:
+At Level 10, the player chooses one of:
 
 - [[Tanker]]
 - [[Fighter]]
@@ -12,24 +12,17 @@ When an unclassed Hunter reaches **Level 10**, they can choose one of five base 
 - [[Spellcaster]]
 - [[Support]]
 
-The base class is chosen by the player.
-
 ## Random Subclass Awakening
 
 The subclass is **not chosen by the player**.
 
-When the base class is selected, DaemoniaCraft automatically rolls one subclass from that class's current subclass pool.
+When the base class is selected, one subclass from that class's current pool is rolled with equal probability.
 
-Each subclass within a class's current pool has an equal chance of being selected.
+The player's combat level then resets to Level 1.
 
-After class selection, the player's combat level resets to **Level 1** and class progression begins.
-
-## Current Subclass Pools
+## Current Pools
 
 ### Tanker
-
-Tanker currently has **5** possible awakenings:
-
 - Arctic Knight
 - Guardian
 - Awakened Paladin
@@ -37,9 +30,6 @@ Tanker currently has **5** possible awakenings:
 - Barbarian
 
 ### Fighter
-
-Fighter currently has **6** possible awakenings:
-
 - Awakened Arsenalist
 - Awakened Dragon Warrior
 - Awakened Martial Artist
@@ -48,9 +38,6 @@ Fighter currently has **6** possible awakenings:
 - Thunder Ronin
 
 ### Assassin
-
-Assassin currently has **5** possible awakenings:
-
 - Awakened Gunslinger
 - Awakened Ninja Samurai
 - Phoenix Hunter
@@ -58,9 +45,6 @@ Assassin currently has **5** possible awakenings:
 - Beast Slayer
 
 ### Spellcaster
-
-Spellcaster currently has **6** possible awakenings:
-
 - Awakened Cryomancer
 - Awakened Pyromancer
 - Shadowmancer
@@ -69,24 +53,19 @@ Spellcaster currently has **6** possible awakenings:
 - Awakened Necromancer
 
 ### Support
-
-Support currently has **4** possible awakenings:
-
 - Awakened Bard
 - Awakened Cleric
 - Druid
 - Beastmaster
 
-## What Does a Subclass Change?
+## Skills
 
-A subclass determines the specialised skill set unlocked for that character.
+The subclass determines the specialised ability set built on top of the base class.
 
-This means two players who choose the same base class can awaken into different combat styles.
-
-The base class controls the character's underlying class stat progression, while the subclass provides the specialised abilities built on top of it.
+Every current subclass ability is documented directly on its parent class page rather than being split across dozens of small pages.
 
 ## Related Pages
 
 - [[Classes]]
-- [[Ranks]]
-- [[Getting Started]]
+- [[Combat Mechanics]]
+- [[Runestones]]
