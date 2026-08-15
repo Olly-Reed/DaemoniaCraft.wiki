@@ -4,33 +4,19 @@ This is the recommended early-game path for a new DaemoniaCraft player.
 
 ## 1. Complete the Tutorial
 
-Your first priority should be completing the [[Tutorial]].
+Your first priority is the [[Tutorial]].
 
-It introduces many of DaemoniaCraft's most important systems, including:
-
-- Starter E-Rank equipment
-- Custom monsters
-- Skills and skill binding
-- The casting bar
-- Attribute Points
-- `/system`
-- `/profile`
-- Essence Stones
-- Blacksmithing
-- Class-restricted equipment
-- Reviving downed players
-- Custom food
-- Dungeons and bosses
+It teaches the basic systems needed to begin playing, including starter equipment, custom combat, skills, Attribute Points, `/system`, `/profile`, Essence Stones, Blacksmithing, reviving and custom food.
 
 ## 2. Reach Level 10
 
 You begin as an **E-Rank Hunter without a class**.
 
-After completing the tutorial, focus on reaching **Level 10**. This unlocks class selection.
+After the tutorial, level this initial Hunter to **Level 10**. This unlocks class selection.
 
-## 3. Choose Your Class
+## 3. Choose a Base Class
 
-At Level 10, choose one of the five base classes:
+Choose one of:
 
 - [[Tanker]]
 - [[Fighter]]
@@ -38,41 +24,35 @@ At Level 10, choose one of the five base classes:
 - [[Spellcaster]]
 - [[Support]]
 
-Your class determines your natural stat progression and the pool of subclasses you can awaken into.
+Your base class controls your natural stat progression and which subclasses you can awaken.
 
-## 4. Awaken Your Subclass
+## 4. Awaken a Random Subclass
 
-When you select your class, one of that class's subclasses is **automatically selected at random**.
+When your base class is selected, one subclass from that class's pool is automatically rolled at random.
 
-Your subclass determines your specialised combat identity and skill set.
+You do **not** choose the subclass.
 
 See [[Awakening and Subclasses]].
 
-## 5. Return to Level 1
+## 5. Begin Again at Level 1
 
-After selecting your class, your combat level resets to **Level 1**.
+After class selection, your combat level resets to **Level 1** and your class progression begins.
 
-You then begin progressing again with the natural stats and scaling of your chosen class.
+The full progression ladder is:
 
-The main rank milestones are:
+**E → D → C → B → A → S → S+ → S2 → SSS → N**
 
-**E → D → C → B → A → S**
-
-Each class page shows its natural stats at these milestones with:
-
-- No equipment
-- No spent Attribute Points
+See [[Ranks]].
 
 ## 6. Build Your Character
 
-As you level, focus on:
+As you progress:
 
-- Learning your subclass skills
-- Assigning skills to your skill slots
-- Spending Attribute Points
-- Understanding your class's strengths
-- Improving your equipment
-- Taking on progressively stronger content
+- Learn your subclass abilities on your class page.
+- Spend the **3 Attribute Points** gained each level.
+- Improve and specialise your [[Equipment]].
+- Learn additional skills through [[Runestones]].
+- Learn common systems such as Block, Dodge, Parry and PvP on [[Combat Mechanics]].
 
 ## Useful Commands
 
@@ -82,13 +62,18 @@ As you level, focus on:
 | `/profile` | View your Stats, Attributes and Level |
 | `/attr` | Spend Attribute Points |
 | `/skills` | View and assign skills |
-| `/kit erank` | Claim E-Rank starter equipment |
+| `/kit erank` | Claim E-Rank tutorial equipment |
 | `/cooking` | Access custom food crafting |
+| `/rankguide` | View Hunter rank progression |
+| `/blacksmith` | Open Blacksmithing |
+| `/forge` | Alias for Blacksmithing |
+| `/enchanter` | Open the Enchanter |
 
 ## Continue Reading
 
-- [[Classes]]
 - [[Ranks]]
+- [[Classes]]
 - [[Attributes]]
-- [[Stats]]
-- [[Elements]]
+- [[Combat Mechanics]]
+- [[Equipment]]
+- [[Runestones]]
