@@ -2,20 +2,20 @@
 
 **DaemoniaCraft** is a **Towny × RPG Minecraft server inspired by _Solo Leveling_**.
 
-DaemoniaCraft combines two main styles of gameplay:
+The server combines two major forms of progression:
 
-- **Hunter progression** — level up, awaken a class and subclass, develop your stats and skills, improve your equipment and take on increasingly dangerous PvE content.
-- **Towny progression** — build settlements, join towns and nations, trade with other players and take part in a persistent player-driven world.
+- **Hunter progression** — awaken a class, develop a subclass, level from E through N, build your stats and learn additional skills.
+- **Towny progression** — build on a 1:750 Earth map, create towns and nations, participate in the economy and shape the player-driven world.
 
 ## New Player Path
 
 1. Complete the [[Tutorial]].
-2. Level your unclassed Hunter to **Level 10**.
+2. Reach **Level 10** as an unclassed E-Rank Hunter.
 3. Choose one of the five [[Classes]].
-4. A subclass from your chosen class is automatically selected at random.
-5. Your combat level resets to **Level 1** and your class progression begins.
-6. Progress through the rank system, spend Attribute Points and develop your build.
-7. Improve your build through increasingly powerful [[Equipment]].
+4. A subclass from that class is awakened automatically at random.
+5. Your combat level resets to **Level 1**.
+6. Begin your class progression through the full [E–N rank ladder](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Ranks).
+7. Develop your character through [[Attributes]], subclass skills, [[Runestones]] and [[Equipment]].
 
 ## Character & Progression
 
@@ -27,6 +27,8 @@ DaemoniaCraft combines two main styles of gameplay:
 - [[Attributes]]
 - [[Stats]]
 - [[Elements]]
+- [[Combat Mechanics]]
+- [[Runestones]]
 
 ## Equipment
 
@@ -36,3 +38,16 @@ DaemoniaCraft combines two main styles of gameplay:
 - [[Accessories]]
 - [[Blacksmithing]]
 - [[Enchanting and Modifiers]]
+
+## World & Economy
+
+- [[World and Towny]]
+- [[Economy and Currencies]]
+
+## Items
+
+- [[Items and Resources]]
+
+## Reference
+
+- [[FAQ and Glossary]]
