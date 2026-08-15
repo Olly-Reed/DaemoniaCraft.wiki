@@ -1,61 +1,50 @@
 # Classes
 
-At **Level 10**, an unclassed Hunter can choose one of DaemoniaCraft's five base classes.
+At Level 10, an unclassed Hunter chooses one of DaemoniaCraft's five base classes.
 
-Choosing a class begins the player's main class progression:
-
-1. Select a base class.
-2. A subclass belonging to that class is **automatically selected at random**.
-3. The player's combat level resets to **Level 1**.
-4. The player begins levelling again using that class's natural stat progression.
+The class determines the character's natural stat curve, starter class equipment and random subclass pool.
 
 ## Base Classes
 
-| Class | General Role | Class Starter Equipment | Subclass Pool |
-|---|---|---|---:|
-| [[Tanker]] | Heavy defensive frontline | Sword, Shield, Heavy Armor, Ring | 5 |
-| [[Fighter]] | Physical / weapon damage | Sword, Gauntlet, Light Armor, Ring | 6 |
-| [[Assassin]] | High offensive and evasive damage | Dagger, Gauntlet, Light Armor, Ring | 5 |
-| [[Spellcaster]] | Magical damage and spellcasting | Wand, Tome, Spellcaster Armor, Ring | 6 |
-| [[Support]] | Healing and magical support | Wand, Tome, Spellcaster Armor, Ring | 4 |
+| Class | General Role | Skill Slots | Subclasses | Class Starter Equipment |
+|---|---|---:|---:|---|
+| [[Tanker]] | Heavy defensive frontline | 6 | 5 | Sword, Shield, Heavy Armor, Ring |
+| [[Fighter]] | Physical and weapon damage | 6 | 6 | Sword, Gauntlet, Light Armor, Ring |
+| [[Assassin]] | High offense, critical hits and evasion | 6 | 5 | Dagger, Gauntlet, Light Armor, Ring |
+| [[Spellcaster]] | Magical damage and spellcasting | 7 | 6 | Wand, Tome, Spellcaster Armor, Ring |
+| [[Support]] | Healing, magical support and utility | 7 | 4 | Wand, Tome, Spellcaster Armor, Ring |
 
-The equipment above is the E-Rank class equipment currently granted when that class is selected.
+## Class Selection
 
-## Base Stats
+When a class is selected:
 
-Each class has different natural stat growth.
+1. A subclass belonging to that class is automatically rolled at random.
+2. The player's combat level resets to Level 1.
+3. The player's natural class stat progression begins.
+4. The subclass's skill set becomes available.
 
-The individual class pages show class-only values at:
-
-- **E Rank / Level 1**
-- **D Rank / Level 10**
-- **C Rank / Level 25**
-- **B Rank / Level 50**
-- **A Rank / Level 80**
-- **S Rank / Level 100**
-
-The tables assume:
-
-- **No equipment**
-- **No spent Attribute Points**
+See [[Awakening and Subclasses]].
 
 ## Attribute Points
 
-All five base classes gain **3 Attribute Points every level**.
+All five base classes currently gain **3 Attribute Points per level**.
+
+These are added separately from the class's natural stat growth.
 
 See [[Attributes]].
 
-## Skills
+## Class Pages
 
-The current class configurations provide **six active skill slots**.
+Each class page contains:
 
-The actual abilities available to a player are determined by their subclass.
-
-See [[Awakening and Subclasses]].
+- natural E–N stat milestone tables;
+- starter equipment;
+- subclass pool;
+- every current subclass skill and its player-facing values.
 
 ## Related Pages
 
 - [[Awakening and Subclasses]]
 - [[Ranks]]
 - [[Attributes]]
-- [[Stats]]
+- [[Combat Mechanics]]
