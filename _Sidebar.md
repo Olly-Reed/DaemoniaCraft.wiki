@@ -10,7 +10,6 @@
 - [[Awakening and Subclasses]]
 
 ### Classes
-
 - [[Tanker]]
 - [[Fighter]]
 - [[Assassin]]
@@ -18,16 +17,26 @@
 - [[Support]]
 
 ### Character Systems
-
 - [[Attributes]]
 - [[Stats]]
 - [[Elements]]
+- [[Combat Mechanics]]
+- [[Runestones]]
 
 ## Equipment
-
 - [[Equipment]]
 - [[Weapons]]
 - [[Armor]]
 - [[Accessories]]
 - [[Blacksmithing]]
 - [[Enchanting and Modifiers]]
+
+## World & Economy
+- [[World and Towny]]
+- [[Economy and Currencies]]
+
+## Items
+- [[Items and Resources]]
+
+## Reference
+- [[FAQ and Glossary]]
