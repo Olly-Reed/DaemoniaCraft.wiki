@@ -90,7 +90,7 @@ These are the **raw Rune potential ranges before the receiving item's multiplier
 | Skill Critical Strike Chance | 0.25–1 | 0.75–2 | 1.5–3 | 2.5–4.5 | 3.5–6 |
 | Skill Critical Strike Power | 2–6 | 4–10 | 7–14 | 11–19 | 15–25 |
 | Defense | 5–25 | 15–55 | 40–100 | 80–180 | 140–300 |
-| Max Health % | 0.5–2% | 1–3.5% | 2–5% | 3.5–7% | 5–10% |
+| Max Health % | 3-5% | 5-8% | 8-12% | 11-16% | 15-20% |
 | Block Rating | 1–3 | 2–5 | 4–8 | 7–12 | 10–16 |
 | Dodge Rating | 0.5–1.5 | 1–2.5 | 2–4 | 3.5–6 | 5–8 |
 | Parry Rating | 0.5–2 | 1.5–3.5 | 3–5.5 | 4.5–8 | 6–10 |
