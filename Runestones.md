@@ -4,9 +4,8 @@ Runestones provide **additional skills outside your randomly awakened subclass s
 
 The current Runestone skill catalogue contains **268 available skills**, grouped below by the rank shown on each skill.
 
-A **Runestone Fragment** is described as a fragment that can be redeemed for Runes at the **Rune Master**.
 
-> The tables below document the current Runestone skill definitions. They do not imply an additional acquisition source beyond what is explicitly stated above.
+> The tables below document the current Runestone skill definitions.
 
 <details>
 <summary><strong>E-Rank Runestone Skills</strong> — 23 skills</summary>
