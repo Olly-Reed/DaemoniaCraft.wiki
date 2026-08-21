@@ -44,6 +44,10 @@
 
 - [[Items and Resources]]
 
+## Events & Activities
+
+- [[Spawn Gates]]
+
 ## Reference
 
 - [[FAQ and Glossary]]
