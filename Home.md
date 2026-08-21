@@ -14,7 +14,7 @@ The server combines two major forms of progression:
 3. Choose one of the five [[Classes]].
 4. A subclass from that class is awakened automatically at random.
 5. Your combat level resets to **Level 1**.
-6. Begin your class progression through the full [E–N rank ladder](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Ranks).
+6. Begin your class progression through the full [[Ranks]] ladder.
 7. Develop your character through [[Attributes]], subclass skills, [[Runestones]] and [[Equipment]].
 
 ## Character & Progression
@@ -33,6 +33,7 @@ The server combines two major forms of progression:
 ## Equipment
 
 - [[Equipment]]
+- [[Cores]]
 - [[Weapons]]
 - [[Armor]]
 - [[Accessories]]
