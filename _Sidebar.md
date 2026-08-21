@@ -44,8 +44,9 @@
 
 - [[Items and Resources]]
 
-## Events & Activities
+## Dungeons & Events
 
+- [[Dungeons]]
 - [[Spawn Gates]]
 
 ## Reference
