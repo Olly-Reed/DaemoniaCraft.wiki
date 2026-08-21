@@ -47,6 +47,7 @@
 ## Dungeons & Events
 
 - [[Dungeons]]
+- [[Dungeon Catalogue]]
 - [[Spawn Gates]]
 
 ## Reference
