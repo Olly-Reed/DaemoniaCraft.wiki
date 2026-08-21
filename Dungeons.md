@@ -6,6 +6,11 @@ Dungeons are accessed through:
 
 The Dungeon tab opens the **Gate Scanner**, where you can scan for Gates, choose a Gate to enter, manage cleared Gates and send completed Gates for Mining.
 
+
+## Ranked Dungeon Catalogue
+
+For the current E–A procedural Dungeon themes, enemy families, bosses, elemental matchups and rare boss Runestones, see [[Dungeon Catalogue]].
+
 ---
 
 # Gate Scanner
@@ -303,6 +308,7 @@ The cost falls as the Mining timer counts down.
 
 # Related Pages
 
+- [[Dungeon Catalogue]]
 - [[Spawn Gates]]
 - [[Combat Mechanics]]
 - [[Equipment]]
