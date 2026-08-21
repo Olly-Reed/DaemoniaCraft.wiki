@@ -138,14 +138,17 @@ The relevant fitting tables are included directly on [[Weapons]] and [[Armor]] r
 A forged item can later interact with:
 
 - [[Enchanting and Modifiers]]
-- Core sockets
+- [[Cores]]
 - Equipment upgrades
 
-See [[Equipment]] for Core sockets and +10 upgrade progression.
+Core sockets are rolled when eligible equipment is created. Their socket chances and all 25 Core effects are documented on [[Cores]].
+
+See [[Equipment]] for the wider equipment system and +10 upgrade progression.
 
 ## Related Pages
 
 - [[Equipment]]
+- [[Cores]]
 - [[Weapons]]
 - [[Armor]]
 - [[Accessories]]
