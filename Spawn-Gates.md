@@ -381,6 +381,7 @@ Defeating a Silver Slime in this Gate currently awards:
 
 ## Related Pages
 
+- [[Dungeons]]
 - [[Combat Mechanics]]
 - [[Equipment]]
 - [[Cores]]
