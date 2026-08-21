@@ -56,4 +56,5 @@ The server combines two major forms of progression:
 ## Dungeons & Events
 
 - [[Dungeons]]
+- [[Dungeon Catalogue]]
 - [[Spawn Gates]]
