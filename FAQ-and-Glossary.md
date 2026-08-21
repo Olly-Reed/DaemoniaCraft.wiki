@@ -12,7 +12,7 @@ You choose one of the five [[Classes]], automatically awaken a random subclass f
 No. You choose the base class; the subclass is rolled automatically from that class's pool.
 
 ### Why did my level reset?
-The Level 10 reset marks the start of your real class progression. Your new class then progresses from Level 1 through the full [E–N rank ladder](https://github.com/ycgc566wz5-eng/DaemoniaCraft/wiki/Ranks).
+The Level 10 reset marks the start of your real class progression. Your new class then progresses from Level 1 through the full [[Ranks]] ladder.
 
 ### How many skill slots does my class have?
 Tanker, Fighter and Assassin have 6 active skill slots. Spellcaster and Support have 7.
@@ -60,7 +60,21 @@ It affects success chance and moves the accessible roll window upward inside the
 A rank-specific monster resource used in same-rank Blacksmith crafting. E–A stones are also used by corresponding Enchanting Rune tiers.
 
 ### What is a Core?
-A Core is socketed into a matching MIGHT, AEGIS, INSTINCT, ARCANE or RUIN Core socket to add a specialised combat effect. See [[Equipment]].
+A Core is a socketable equipment item with a named combat effect and an additional family-based stat roll.
+
+Eligible crafted equipment can roll MIGHT, AEGIS, INSTINCT, ARCANE or RUIN Core sockets.
+
+Matching copies of the **same named Core** strengthen that Core's main effect up to the 3-Core tier.
+
+See [[Cores]] for all 25 current Cores and their exact effects.
+
+### Does having two Cores from the same family give the 2-Core effect?
+Not unless they are the **same named Core**.
+
+For example:
+
+- Momentum + Hunter = 1-Core Momentum and 1-Core Hunter
+- Momentum + Momentum = 2-Core Momentum
 
 ### What does Scrap do?
 Scrap repairs durability. Standard Blacksmith crafting does not use Scrap.
@@ -96,7 +110,9 @@ Yes. The current death charge is 10% of your balance, capped at $250,000.
 | **Material** | Blacksmith construction choice that adds a secondary equipment identity. |
 | **Fitting** | Optional Blacksmith construction modifier applied while forging. |
 | **Core** | Socketable combat-effect item belonging to MIGHT, AEGIS, INSTINCT, ARCANE or RUIN. |
-| **Core Socket** | Typed socket on eligible crafted equipment. |
+| **Core Family** | The socket category a Core belongs to: MIGHT, AEGIS, INSTINCT, ARCANE or RUIN. |
+| **Matching Core** | Another copy of the same named Core; used for 1 / 2 / 3 Core scaling. |
+| **Core Socket** | Family-typed socket on eligible crafted equipment. |
 | **Scrap** | Rank-specific durability repair material. |
 | **Townblock** | A 16 × 16 Towny claim. |
 | **Outpost** | A Towny claim separated from the town's main connected claims. |
@@ -109,4 +125,5 @@ Yes. The current death charge is 10% of your balance, capped at $250,000.
 - [[Classes]]
 - [[Combat Mechanics]]
 - [[Equipment]]
+- [[Cores]]
 - [[Items and Resources]]
